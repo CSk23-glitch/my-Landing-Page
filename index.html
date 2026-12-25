@@ -1,221 +1,88 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Santhosh Kumar S | Data Engineer | Databricks Certified Professional</title>
-    <meta name="description" content="Santhosh Kumar S — Data Engineer and Databricks Certified Data Engineer Professional and Associate with 4+ years of enterprise IT experience.">
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Santhosh Kumar S — Data Engineer and Databricks Certified Data Engineer Associate in Bengaluru, with 4+ years at Infosys. Python, SQL, PySpark, Azure Databricks and enterprise ETL.">
+  <meta name="theme-color" content="#0b1018">
+  <title>Santhosh Kumar S | Data Engineer</title>
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
-
-    <header id="navbar" class="navbar">
-        <div class="container">
-    <div class="branding">
-        <a href="https://csk23-glitch.github.io/my-Landing-Page/" class="logo-link">
-            <span class="logo-box">SK</span>
-        </a>
-        <span class="full-name">Santhosh Kumar S</span>
-    </div>
-    
-    <nav>
-        <a href="#skills" data-nav="skills">Skills</a>
-        <a href="#experience" data-nav="experience">Experience</a>
-        <a href="#projects" data-nav="projects">Projects</a>
-        <a href="#certifications" data-nav="certifications">Certifications</a>
-        <a href="#contact" data-nav="contact">Contact</a>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="brand" href="#main" aria-label="Santhosh Kumar S — home">SK<span>.</span></a>
+      <div class="links">
+        <a href="#skills">Expertise</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#certifications">Credentials</a><a href="#contact">Contact</a>
+      </div>
     </nav>
-</div>
-    </header>
-
-    <section id="hero" class="hero-section">
-        <div class="container">
-            <div class="hero-content">
-                <p class="tagline">Technology Analyst | Infosys</p>
-                <h2>Building Reliable, Scalable Data Pipelines.</h2>
-                <h3>Data Engineer with 4+ years of experience at Infosys, specializing in Python, SQL, PySpark, Databricks and enterprise ETL. Databricks Certified Data Engineer Professional and Associate.</h3>
-                <div class="stats-bar">
-                    <div class="stat-item"><span>+30%</span><p>SQL Performance Improvement</p></div>
-                    <div class="stat-item"><span>-80%</span><p>Manual Effort Saved</p></div>
-                </div>
-            </div>
-        </div>
+  </header>
+  <main class="wrap" id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <p class="eyebrow">Santhosh Kumar S · Data Engineer · Bengaluru</p>
+        <h1 id="hero-title">Building reliable <em>data systems.</em></h1>
+        <p class="intro">Technology Analyst at Infosys with 4+ years of experience in enterprise data engineering, ETL/ELT, data quality and automation. Databricks Certified Data Engineer Associate.</p>
+        <ul class="tags" aria-label="Core technologies"><li>Databricks</li><li>PySpark</li><li>Python</li><li>SQL</li><li>Delta Lake</li></ul>
+        <div class="actions"><a class="primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a><a class="secondary" href="#contact">Get in touch</a></div>
+      </div>
+      <aside class="pipeline" aria-label="Illustrative lakehouse architecture">
+        <div class="diagram-heading"><span>Lakehouse architecture</span><span class="indicator" aria-hidden="true"></span></div>
+        <div class="node"><small>Ingest</small><b>Source data</b><span>Databases · Files</span></div>
+        <div class="arrow" aria-hidden="true">↓</div>
+        <div class="node"><small>Transform</small><b>Databricks &amp; PySpark</b><div class="layers"><span class="bronze">Bronze</span><span class="silver">Silver</span><span class="gold">Gold</span></div></div>
+        <div class="arrow" aria-hidden="true">↓</div>
+        <div class="node"><small>Serve</small><b>Analytics-ready data</b><span>Quality checks · Reporting</span></div>
+      </aside>
     </section>
-
-    <section id="skills" class="section skill-visualizer">
-        <div class="container">
-            <h2 class="section-title"><i class="fas fa-chart-line"></i> Core Competencies</h2>
-            <div class="skill-tabs">
-                <button class="tab-btn active" data-skill="etl">Data Engineering</button>
-                <button class="tab-btn" data-skill="analytics">Python & Analytics</button>
-                <button class="tab-btn" data-skill="bi">Business Intelligence</button>
-                <button class="tab-btn" data-skill="db">Databases</button>
-                <button class="tab-btn" data-skill="ex">AI & Dev Tools</button>
-            </div>
-            
-            <div id="etl-content" class="skill-content active">
-                <h3>Databricks, PySpark & Informatica</h3>
-                <p>Enterprise ETL/ELT development, Databricks Workflows, Unity Catalog, Spark SQL, PySpark, Informatica PowerCenter and IICS. Experience with data quality, monitoring and root cause analysis.</p>
-            </div>
-            <div id="analytics-content" class="skill-content">
-                <h3>Python (Pandas, NumPy, Matplotlib)</h3>
-                <p>Developing Python-based analytics solutions and automating data extraction/validation, reducing time by 30%.</p>
-            </div>
-            <div id="bi-content" class="skill-content">
-                <h3>Power BI & DAX</h3>
-                <p>Designed interactive Power BI dashboards for real-time reporting and created an alert system for critical KPI tracking.</p>
-            </div>
-            <div id="db-content" class="skill-content">
-                <h3>Database</h3>
-                <p>SQL, Oracle, MySQL and PostgreSQL. Query optimization, data validation and warehouse analysis.</p>
-            </div>
-            <div id="ex-content" class="skill-content">
-                <h3>AI-assisted Development & Cloud</h3>
-                <p>Professional experience with GitHub Copilot, Claude / Claude Code, Devin AI, Git/GitHub, Docker and AWS. Google Antigravity is used for personal projects.</p>
-            </div>
-        </div>
+    <section class="metrics" aria-label="Career highlights">
+      <div><strong>4+</strong><span>Years of IT experience</span></div>
+      <div><strong>30%</strong><span>SQL performance improvement</span></div>
+      <div><strong>60%</strong><span>Less manual effort in daily progress tracking</span></div>
+      <div><strong>5</strong><span>Member ETL monitoring team managed</span></div>
     </section>
-
-    <section id="experience" class="section experience-timeline">
-        <div class="container">
-            <h2 class="section-title"><i class="fas fa-briefcase"></i> Experience Timeline</h2>
-
-            <div class="timeline">
-    <div class="timeline-wrapper"> <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-                <h3>Technology Analyst @ Infosys Limited</h3>
-                <p class="duration">Oct 2025 - Present</p>
-                <ul>
-                    <li>Improved SQL query performance by 30%.</li>
-                    <li>Automate manual business processes and address operational challenges using Python.</li>
-                    <li>Perform SQL analysis on Data Warehouse contents to identify and flag anomalies.</li>
-                    <li>Develop and apply ETL fixes to resolve data quality issues and enhance overall processing efficiency.</li>
-                    <li>Design, construct, and maintain Extract, Transform, Load (ETL) processes to migrate data from disparate systems into the Data Warehouse.</li>
-                </ul>
-            </div>
-        </div>
-        
-        <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-                <h3>Senior Systems Engineer @ Infosys Limited</h3>
-                <p class="duration">Apr 2024 - Sep 2025</p>
-                <ul>
-                    <li>Improved SQL query performance by 30%.</li>
-                    <li>Designed and implemented a Python-based alert system for KPI tracking.</li>
-                    <li>Designed ETL pipelines using Informatica PowerCenter.</li>
-                    <li>Enhanced and automated ETL workflows using Informatica PowerCenter.</li> 
-                    </ul>
-            </div>
-        </div>
-
-        <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-                <h3>Systems Engineer @ Infosys Limited</h3>
-                <p class="duration">Feb 2022 - Mar 2024</p>
-                <ul>
-                    <li>Managed a team of 5 in Monitoring the ETL jobs.</li>
-                    <li>Built ETL pipelines using Informatica PowerCenter</li>
-                    <li>Monitor and resolve the daily Informatica Workflows.</li>
-                    <li>Performed root cause analysis and documented errors.</li>
-                    <li>Prepared weekly and monthly project reports.</li>  
-                </ul>
-            </div>
-        </div>
-        
-    </div> </div>
-        </div>
+    <section id="skills">
+      <p class="eyebrow">Technical expertise</p><h2>Built for the data lifecycle.</h2>
+      <div class="grid skills">
+        <article><h3>Lakehouse &amp; orchestration</h3><p>Azure Databricks, Apache Spark, PySpark, Spark SQL, Delta Lake, Auto Loader, medallion architecture, Workflows and Unity Catalog.</p></article>
+        <article><h3>Enterprise integration</h3><p>Informatica PowerCenter, IICS, ETL/ELT, data warehousing, data modelling, validation and monitoring.</p></article>
+        <article><h3>Programming &amp; databases</h3><p>Python, SQL, Pandas, NumPy, Oracle, SQL Server, MySQL and PostgreSQL.</p></article>
+        <article><h3>Cloud &amp; development</h3><p>AWS, Azure Data Lake Storage, Docker, Git, GitHub and Visual Studio Code.</p></article>
+        <article><h3>AI-assisted development</h3><p>GitHub Copilot, Claude / Claude Code and Devin AI. Google Antigravity for personal development projects.</p></article>
+        <article><h3>Analytics &amp; reporting</h3><p>Power BI, DAX, automated KPI reporting and operational dashboards.</p></article>
+      </div>
     </section>
-
-    <section id="projects" class="section projects-grid">
-        <div class="container">
-            <h2 class="section-title"><i class="fas fa-folder-open"></i> Data Solutions & Projects</h2>
-
-            <div class="project-cards-wrapper">
-                
-                <div class="project-card interactive-card">
-                    <div class="card-front">
-                        <h3>Daily KPI Dashboard (Power BI)</h3>
-                        <p>Reduced manual efforts by 80%.</p>
-                        <i class="fas fa-arrow-right"></i>
-                    </div>
-                    <div class="card-back">
-                        <p>Built a Power BI dashboard tracking process KPIs using Oracle DB, utilizing line/bar charts and conditional formatting.</p>
-                    </div>
-                </div>
-                
-                <div class="project-card interactive-card">
-                    <div class="card-front">
-                        <h3>Automated Data Extraction (Python)</h3>
-                        <p>Reduced extraction and validating time by 30%.</p>
-                        <i class="fas fa-arrow-right"></i>
-                    </div>
-                    <div class="card-back">
-                        <p>Automated extraction of business data using cx_Oracle and Python. Exported insights to Excel and integrated with Power BI.</p>
-                    </div>
-                </div>
-
-                <div class="project-card interactive-card">
-                    <div class="card-front">
-                        <h3>Alert System Using Python</h3>
-                        <p>Reduced tracking time by 50%.</p>
-                        <i class="fas fa-arrow-right"></i>
-                    </div>
-                    <div class="card-back">
-                        <p>Built a monitoring tool using Selenium and Python. Triggered automated alerts on critical metric changes.</p>
-                    </div>
-                </div>
-
-                <div class="project-card interactive-card">
-                    <div class="card-front">
-                        <h3>Data Validation and Reporting Using Python</h3>
-                        <p>Reduced overall validation time by 90%.</p>
-                        <i class="fas fa-arrow-right"></i>
-                    </div>
-                    <div class="card-back">
-                        <p>A Data validation automation to validate the data generated on daily basis to detect any anomalies and report it to end user for further action.</p>
-                    </div>
-                </div>
-
-                <div class="project-card interactive-card">
-                    <div class="card-front">
-                        <h3>Source Readiness Checklist Automation</h3>
-                        <p>Reduced overall time by 90%.</p>
-                        <i class="fas fa-arrow-right"></i>
-                    </div>
-                    <div class="card-back">
-                        <p>An automation to check the readiness of the source data with pre defined check list and report it to end users.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section id="experience">
+      <p class="eyebrow">Career</p><h2>Experience at Infosys.</h2>
+      <div class="timeline">
+        <article><time>Oct 2025 — Present</time><div><h3>Technology Analyst</h3><p>Develop Python, SQL and PySpark transformations for enterprise pipelines, including Informatica-to-Databricks migration. Work with Delta Lake and medallion architecture, optimize SQL, and automate data validation and reporting.</p></div></article>
+        <article><time>Mar 2024 — Sep 2025</time><div><h3>Senior Systems Engineer</h3><p>Developed Informatica ETL mappings and SQL transformations, Python/PostgreSQL source-readiness validation, KPI dashboards and automated alerts.</p></div></article>
+        <article><time>Feb 2022 — Feb 2024</time><div><h3>Systems Engineer</h3><p>Built and enhanced Informatica ETL workflows, managed a five-member monitoring team, investigated job failures and performed data quality checks.</p></div></article>
+      </div>
     </section>
-
-    <section id="certifications" class="section">
-        <div class="container">
-            <h2 class="section-title"><i class="fas fa-certificate"></i> Certifications</h2>
-            <h3>Databricks Certified Data Engineer Professional</h3>
-            <p>October 2026</p>
-            <h3>Databricks Certified Data Engineer Associate</h3>
-            <p>March 2026</p>
-        </div>
+    <section id="projects">
+      <p class="eyebrow">Selected work</p><h2>Engineering with measurable impact.</h2>
+      <div class="grid projects">
+        <article class="featured"><small>Databricks · PySpark · Delta Lake</small><h3>Informatica to Databricks migration</h3><p>Developed PySpark and Spark SQL transformations for enterprise ETL workloads, preparing Bronze, Silver and Gold datasets for downstream analytics.</p><div class="project-flow" aria-label="Transformation layers"><span>Bronze</span><i aria-hidden="true">→</i><span>Silver</span><i aria-hidden="true">→</i><span>Gold</span></div></article>
+        <article><small>Power BI · SQL · DAX</small><h3>Wind fleet performance dashboard</h3><strong>60%</strong><p>Reduction in daily progress-tracking effort using automated refresh and data modelling.</p></article>
+        <article><small>Python · SQL · Pandas</small><h3>Data validation &amp; reporting</h3><p>Automated daily warehouse quality checks and accuracy reporting using predefined business validation rules.</p></article>
+        <article><small>Python · PostgreSQL</small><h3>Source readiness validator</h3><p>Automated checks for database and table readiness, data availability and end-user notifications.</p></article>
+        <article><small>RAG · AWS RDS · PostgreSQL</small><h3>Internal RAG prototype</h3><p>Contributed to a demonstration for retrieving business logic, reporting queries, formulas and validation information.</p></article>
+        <article><small>Docker · Caddy · VPS</small><h3>Food e-commerce application</h3><p>Developed and deployed a multi-shop e-commerce application with categories, variants, coupons, checkout and order management.</p></article>
+      </div>
+      <a class="more" href="https://github.com/CSk23-glitch">Explore my GitHub repositories ↗</a>
     </section>
-    <footer id="contact" class="footer">
-        <div class="container">
-            <h3>Let's connect about data engineering.</h3>
-            <p>Connect with me:</p>
-            <div class="social-links">
-                <a href="mailto:santhoshskumar231099@gmail.com" class="social-icon" aria-label="Email"><i class="fas fa-envelope"></i></a>
-                <a href="https://www.linkedin.com/in/kumarsanthosh23" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/CSk23-glitch" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
-            </div>
-            <p class="copyright">Santhosh Kumar S</p>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+    <section id="certifications"><p class="eyebrow">Credentials</p><h2>Certification &amp; education.</h2>
+      <div class="grid credentials">
+        <article><small>Databricks · March 2026</small><h3>Certified Data Engineer Associate</h3></article>
+        <article><small>VTU · 2021</small><h3>B.E. Mechanical Engineering</h3><p>Sapthagiri College of Engineering · CGPA 8.3/10</p></article>
+      </div>
+    </section>
+    <section id="contact"><p class="eyebrow">Contact</p><h2>Let's connect.</h2><p>Interested in data engineering and lakehouse opportunities.</p>
+      <div class="actions"><a class="primary" href="mailto:santhoshskumar231099@gmail.com">Email me ↗</a><a class="secondary" href="https://www.linkedin.com/in/kumarsanthosh23">LinkedIn ↗</a><a class="secondary" href="https://github.com/CSk23-glitch">GitHub ↗</a></div>
+    </section>
+  </main>
+  <footer class="wrap"><span>Santhosh Kumar S</span><span>Data Engineering · Bengaluru</span></footer>
 </body>
 </html>
